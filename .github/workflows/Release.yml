@@ -158,8 +158,8 @@ jobs:
 
           | 平台 | 上游地址 |
           |------|---------|
-          | amd64   | `https://amd64.31888.xyz/` |
-          | arm64   | `https://arm64.31888.xyz/` |
+          | amd64   | `https://amd64.oooen.com/` |
+          | arm64   | `https://arm64.oooen.com/` |
           | freebsd | `https://00.ssss.nyc.mn/freebsd-*.so` |
 
           BODYEOF
