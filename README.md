@@ -1,9 +1,5 @@
 # 哪吒面板 · Koyeb 低配部署
 
-容器化部署哪吒面板（dashboard + agent + nginx + cloudflared），自动备份到 GitHub，面板支持指定版本、可选自动更新、Argo 隧道。本公开版不含图片/音乐 API 服务。
-
-镜像由 GitHub Actions 构建并推送到 GHCR（`ghcr.io/<owner>/<repo>:latest`），也可本地 `docker build -t nezha-koyeb .` 自行构建。
-
 **目标配置：0.1 vCPU / 512MB RAM / 2GB SSD**（Koyeb 免费档），全栈按此调优，见文末「低配调优」。
 
 > ⚠️ **首次安装完成后第一件事：进面板改密码**（默认 `admin/admin`）。
