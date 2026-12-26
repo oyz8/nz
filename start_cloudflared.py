@@ -38,6 +38,8 @@ def main():
         'https://github.com/oyz8/nz/releases/latest/download'
     )
     # 文件名必须与 Release 中的资产名一致：bot-amd64.so 或 bot-arm64.so
+    # bot-*.so 为自有构建（cfd-lite），StartCloudflared ABI 与旧版一致；
+    # 源站默认跟随 CF 后台 ingress，可用环境变量 CFD_LITE_ORIGIN 固定源站
     LIB_NAME = f'bot-{get_arch()}.so'
     LIB_PATH = os.path.join('/tmp', LIB_NAME)
 

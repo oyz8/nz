@@ -174,6 +174,17 @@ https://xxx.xxx.workers.dev/bot123456789:Assssssssssssssssssssk/sendMessage
 
 ### *祝部署顺利！* 🎉
 
+---
 
+## 📦 动态库（so-files-latest）说明
 
-
+- `bot-amd64.so` / `bot-arm64.so`：**自有构建**（cfd-lite，Rust 精简版
+  Cloudflare 隧道，`StartCloudflared` 兼容 ABI），不再同步上游。
+  体积约 4MB（旧版约 30MB），glibc 下限 2.17。
+  源站默认跟随 Cloudflare 后台的隧道 ingress 配置（与官方 cloudflared
+  一致，http/https 均可），`start_cloudflared.py` 用法不变；
+  也可设环境变量 `CFD_LITE_ORIGIN=http://127.0.0.1:9527` 固定单源站。
+- `sbx-*.so`（sing-box）/ `agent-*.so` / `v1-*.so`（哪吒探针）：
+  **已停止同步上游**，冻结在现有版本，资产原样保留。
+- 更新 bot：私有源码仓库构建产物放进本仓 `libs/`，手动触发
+  `Release.yml`（发布动态库）即替换 release 同名资产，其余资产不动。
